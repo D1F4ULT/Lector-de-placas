@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+build/
+dist/
+
+data/*.db
+data/images/*.jpg
+data/images/*.png
+exports/
